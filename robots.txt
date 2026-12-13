@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://hanrai.github.io/sitemap.xml

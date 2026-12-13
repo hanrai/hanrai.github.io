@@ -1,0 +1,23 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>XSeal: Microarchitectural Optimization of SIMD-Resident Genomic Sampling Pipelines</title>
+<meta name="citation_title" content="XSeal: Microarchitectural Optimization of SIMD-Resident Genomic Sampling Pipelines">
+<meta name="citation_author" content="Fan, Lei">
+<meta name="citation_publication_date" content="2026/05/22">
+<meta name="citation_doi" content="10.5281/zenodo.20338868">
+<meta name="citation_pdf_url" content="https://hanrai.github.io/papers/xseal/main.pdf">
+<meta name="citation_abstract_html_url" content="https://hanrai.github.io/papers/xseal/">
+<meta name="citation_language" content="en">
+<link rel="canonical" href="https://hanrai.github.io/papers/xseal/"><link rel="stylesheet" href="/style.css"></head>
+<body><header><a class="logo" href="/" aria-label="Lei Fan home">LF</a><nav><a href="/" >About</a><a href="/#research">Research</a><a href="/#publications" class=active>Publications</a></nav></header><main><article><small>PREPRINT &nbsp; · &nbsp; 22 MAY 2026</small><h1>XSeal: Microarchitectural Optimization of SIMD-Resident Genomic Sampling Pipelines</h1>Lei Fan &nbsp; · &nbsp; Independent Researcher
+<p>Zenodo v1 &nbsp; <a href="https://doi.org/10.5281/zenodo.20338868">10.5281/zenodo.20338868</a></p><div class="links"><a href="/papers/xseal/main.pdf">PDF</a><a href="https://doi.org/10.5281/zenodo.20338868">DOI</a><a href="/papers/xseal/#bibtex">BibTeX</a><a href="https://github.com/hanrai/xseal">Code</a></div><h2>Abstract</h2><p>While k-mer sampling is fundamental to bioinformatics, integrating these algorithms into high-throughput pipelines presents scaling challenges on modern processors. We present XSeal, a C++20 library that accelerates genomic sampling using stateless SIMD hashing and a Vector-Stream-Buffer (VSB) pipeline. On page-cache warm memory-mapped inputs, XSeal achieves up to 1.74 Gbp/s sustained hot-memory scanning throughput under L2-cache optimal staging (excluding explicit hash materialization)—a 1.77× to 2.10× speedup over a native-compiled SIMD baseline. Hardware profiling exposes a micro-architectural trade-off we term Topology-Induced Throughput Inversion: under the tested Zen 3 AVX2 workloads, a stateless O(W ) SIMD architecture outperforms the O(1) rolling hash baseline by substantially reducing the executed instruction density from 21.5–23.3 to 7.8–9.3 insn/bp. Furthermore, register-bound SIMD topologies outperform asymptotically optimal sparse-tables by avoiding Store-to-Load Forwarding (STLF) stalls. Integrated as a zero-copy frontend for minimap2, XSeal accelerates data ingestion and sketching by 44.7×. Furthermore, its contiguous memory-staging architecture significantly improves spatial locality for downstream indexing phases, yielding a 2.27× overall end-to-end speedup.</p>
+<h2 id="bibtex">BibTeX</h2><pre>@misc{fan_2026_20338868,
+  author       = {Fan, Lei},
+  title        = {XSeal: Microarchitectural Optimization of SIMD-Resident Genomic Sampling Pipelines},
+  month        = may,
+  year         = 2026,
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.20338868},
+  url          = {https://doi.org/10.5281/zenodo.20338868},
+}
+</pre><a download href="xseal.bib">Download .bib</a><p>The original PDF credits Lei Fan as hanrai. © 2026 hanrai. <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a>.</p></article></main>
+<footer>© 2026 Lei Fan <a href="https://github.com/hanrai">GitHub</a><a href="https://orcid.org/0009-0005-3618-0861">ORCID</a></footer></body></html>
